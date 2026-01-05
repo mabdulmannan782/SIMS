@@ -1,0 +1,22 @@
+﻿@model Teacher
+@{
+    ViewData["Title"] = "Edit Teacher";
+}
+<div class="container mt-5">
+    <h3 >Edit Teacher</h3>
+    <form asp-action="Edit" method="post">
+        <input type="hidden" asp-for="Id" />
+        <div class="form-group">
+            <label>Name</label>
+            <input asp-for="Name" class="form-control" />
+        </div>
+        <div class="form-group mt-1">
+            <label>Email</label>
+            <input asp-for="Email" class="form-control" />
+        </div>
+        <br />
+        <button class="btn btn-primary">Update</button>
+    </form>
+
+
+</div>

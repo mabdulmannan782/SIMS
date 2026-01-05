@@ -1,0 +1,32 @@
+﻿@model IEnumerable<SIMS.Models.Subject>
+
+<h2>Subjects</h2>
+
+<p>
+    <a asp-action="Create" class="btn btn-primary">Add Subject</a>
+</p>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Subject</th>
+            <th>Class</th>
+            <th>Teacher</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var s in Model)
+        {
+            <tr>
+                <td>@s.Name</td>
+                <td>@s.Class?.Name</td>
+                <td>@s.Teacher?.Name</td>
+                <td>
+                    <a asp-action="Edit" asp-route-id="@s.Id">Edit</a> |
+                    <a asp-action="Delete" asp-route-id="@s.Id">Delete</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

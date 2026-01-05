@@ -1,0 +1,36 @@
+﻿@model IEnumerable<SIMS.Models.Teacher>
+
+@{
+    ViewData["Title"] = "Teachers";
+}
+<div class="container mt-5">
+    <h2>Teachers</h2>
+
+    <p class="mt-2">
+        <a asp-action="Create" class="btn btn-primary">Add Teacher</a>
+    </p>
+
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var t in Model)
+            {
+                <tr>
+                    <td>@t.Name</td>
+                    <td>@t.Email</td>
+                    <td>
+                        <a asp-action="Edit" asp-route-id="@t.Id">Edit</a> |
+                        <a asp-action="Delete" asp-route-id="@t.Id">Delete</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+
+</div>

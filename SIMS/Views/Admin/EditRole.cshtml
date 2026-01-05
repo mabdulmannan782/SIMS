@@ -1,0 +1,20 @@
+﻿@model SIMS.Models.Role
+@{
+    ViewData["Title"] = "Edit Role";
+}
+<div class="container mt-5">
+    <h2>Edit Role</h2>
+
+    <form asp-action="EditRole" method="post">
+        <input type="hidden" asp-for="Id" />
+        <div class="form-group">
+            <label asp-for="Name"></label>
+            <input asp-for="Name" class="form-control" />
+            <span asp-validation-for="Name" class="text-danger"></span>
+        </div>
+        <br />
+        <button type="submit" class="btn btn-success">Save</button>
+        <a asp-action="Roles" class="btn btn-secondary">Back</a>
+    </form>
+
+</div>

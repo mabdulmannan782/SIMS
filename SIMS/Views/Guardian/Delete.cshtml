@@ -1,0 +1,10 @@
+﻿@model Subject
+
+<h4>@Model.Name</h4>
+<p>Class: @Model.Class.Name</p>
+<p>Teacher: @Model.Teacher.Name</p>
+
+<form asp-action="Delete" method="post">
+    <input type="hidden" asp-for="Id" />
+    <button class="btn btn-danger">Delete</button>
+</form>

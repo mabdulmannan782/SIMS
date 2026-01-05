@@ -1,0 +1,32 @@
+﻿@model IEnumerable<SIMS.Models.Guardian>
+
+<h2>Guardians</h2>
+
+<p>
+    <a asp-action="Create" class="btn btn-primary">Add Guardian</a>
+</p>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Contact</th>
+            <th>Email</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var g in Model)
+        {
+            <tr>
+                <td>@g.Name</td>
+                <td>@g.Contact</td>
+                <td>@g.Email</td>
+                <td>
+                    <a asp-action="Edit" asp-route-id="@g.Id">Edit</a> |
+                    <a asp-action="Delete" asp-route-id="@g.Id">Delete</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

@@ -1,0 +1,39 @@
+﻿@{
+    ViewData["Title"] = "Login";
+    Layout = "_Layout-login";
+}
+<div class="row">
+    <div class="col-4"></div>
+    <div class="col-4 bg-light p-4" style="margin-top:100px; border-radius:10px;">
+        <h2 class="text-center font-monospace">Login</h2>
+
+        <form asp-action="Login" method="post">
+            <div class="form-group mt-3">
+                <label>Username</label>
+                <input name="username" class="form-control" />
+            </div>
+
+            <div class="form-group">
+                <label>Password</label>
+                <input name="password" type="password" class="form-control" />
+            </div>
+
+            <br />
+            <div class="form-group text-center mt-1">
+                <button type="submit" class="btn btn-primary ps-5 pe-5">Login</button>
+            </div>
+        </form>
+
+    </div>
+    <div class="col-4"></div>
+
+
+@if (!ViewData.ModelState.IsValid)
+{
+    <div class="text-danger">
+        @foreach (var error in ViewData.ModelState.Values.SelectMany(v => v.Errors))
+        {
+            <p>@error.ErrorMessage</p>
+        }
+    </div>
+}

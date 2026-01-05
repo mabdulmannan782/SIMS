@@ -1,0 +1,37 @@
+﻿@model SIMS.Models.Teacher
+@{
+    ViewData["Title"] = "Dashboard";
+}
+
+<h2>Welcome @User.Identity.Name!</h2>
+
+<h4>Your Detail</h4>
+
+<table class="table table-bordered table-striped">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Subjects</th>
+            <th>Classes</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>@Model.Name</td>
+            <td>@Model.Email</td>
+            <td>
+                @foreach(var subject in Model.Subjects ?? Enumerable.Empty<SIMS.Models.Subject>())
+                {
+                    <div>@subject.Name</div>
+                }
+            </td>
+            <td>
+                @foreach(var subject in Model.Subjects ?? Enumerable.Empty<SIMS.Models.Subject>())
+                {
+                    <div>@subject.Class?.Name</div>
+                }
+            </td>
+        </tr>
+    </tbody>
+</table>

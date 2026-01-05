@@ -1,0 +1,59 @@
+﻿@{
+    ViewData["Title"] = "Admin Dashboard";
+}
+<div class="container">
+    <h2>Admin Dashboard</h2>
+
+    <div class="row mt-5">
+        <div class="col-md-3">
+            <div class="card bg-primary text-white p-3 mb-3">
+                <h4>Total Students</h4>
+                <p>@ViewBag.TotalStudents</p>
+                <a class="text-white" asp-controller="Student" asp-action="Index">Manage Students</a>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="card bg-success text-white p-3 mb-3">
+                <h4>Total Teachers</h4>
+                <p>@ViewBag.TotalTeachers</p>
+                <a class="text-white" asp-controller="Teacher" asp-action="Index">Manage Teachers</a>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="card bg-warning text-white p-3 mb-3">
+                <h4>Total Users</h4>
+                <p>@ViewBag.TotalUsers</p>
+                <a class="text-white" asp-controller="Admin" asp-action="Users">Manage Users</a>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="card bg-danger text-white p-3 mb-3">
+                <h4>Total Roles</h4>
+                <p>@ViewBag.TotalRoles</p>
+                <a class="text-white" asp-controller="Admin" asp-action="Roles">Manage Roles</a>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="card bg-info text-white p-3 mb-3">
+                <h4>Total Classes</h4>
+                <p>@ViewBag.TotalClass</p>
+                <a class="text-white" asp-controller="Class" asp-action="Index">Manage Classes</a>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="card bg-dark text-white p-3 mb-3">
+                <h4>Total Subjects</h4>
+                <p>@ViewBag.TotalSubject</p>
+                <a class="text-white" asp-controller="Subject" asp-action="Index">Manage Subjects</a>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="card bg-info text-white p-3 mb-3">
+                <h4>Total Guardians</h4>
+                <p>@ViewBag.TotalGuardians</p>
+                <a class="text-white" asp-controller="Guardian" asp-action="Index">Manage Guardians</a>
+            </div>
+        </div>
+    </div>
+
+</div>

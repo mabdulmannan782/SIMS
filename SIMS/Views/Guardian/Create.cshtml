@@ -1,0 +1,31 @@
+﻿@model SIMS.Models.Guardian
+@{
+    ViewData["Title"] = "Create Guardian";
+
+}
+
+<div class="container">
+    <h2>Create Guardian</h2>
+
+    <form asp-action="Create" method="post">
+        <div class="form-group">
+            <label>Name</label>
+            <input asp-for="Name" class="form-control" />
+        </div>
+
+        <div class="form-group">
+            <label>Contact</label>
+            <input asp-for="Contact" class="form-control" />
+        </div>
+
+        <div class="form-group">
+            <label>Email</label>
+            <input asp-for="Email" class="form-control" />
+        </div>
+
+        <br />
+        <button type="submit" class="btn btn-success">Save</button>
+        <a asp-action="Index" class="btn btn-secondary">Back</a>
+    </form>
+
+</div>

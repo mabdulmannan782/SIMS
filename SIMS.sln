@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36717.8
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SIMS", "SIMS\SIMS.csproj", "{B30BDD13-CB69-4015-8DC6-E6C29378A6FC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B30BDD13-CB69-4015-8DC6-E6C29378A6FC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B30BDD13-CB69-4015-8DC6-E6C29378A6FC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B30BDD13-CB69-4015-8DC6-E6C29378A6FC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B30BDD13-CB69-4015-8DC6-E6C29378A6FC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5BDB2B12-C0A2-428C-AED1-3BC5B523F691}
+	EndGlobalSection
+EndGlobal
